@@ -20,7 +20,7 @@ This repository contains all prompts from NBPro. Each prompt includes:
 - 🖼️ Preview images (may have multiple)
 - 📝 Detailed description
 - 🏷️ Category and tags
-- 🚀 One-click link to nbpro.org generator
+- 🚀 One-click link to generator
 
 Total: **104** prompts.
 
